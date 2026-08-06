@@ -1,6 +1,6 @@
 # first-pr-practice
 
-A tiny practice project for shiping your first pull request.
+A tiny practice project for shipping your first pull request.
 
 ## What's here
 
